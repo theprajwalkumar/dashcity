@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101115">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff641e' d='M10 3h29L22 18h13L4 38l10-14H1l7-8h8l4-5H4z'/%3E%3C/svg%3E">
+  <title>Dash City — Mumbai Delivery Racing</title>
+</head>
+<body data-state="loading">
+  <canvas id="city" aria-label="Dash City 3D motorcycle race"></canvas>
+  <div id="grade"></div>
+  <div id="impact"></div>
+  <div id="loading"><span class="bolt"></span><strong>Starting engines</strong></div>
+  <main id="lobby" hidden>
+    <div id="identity">
+      <div class="location"><span data-icon="pin"></span> Mumbai, India</div>
+      <h1 aria-label="Dash City"><span>DASH</span><span>CITY<i></i></span></h1>
+      <div class="subtitle">Delivery racing</div>
+    </div>
+    <section id="route" aria-label="Select race route">
+      <div class="route-row">
+        <div>
+          <div class="overline">Route <b id="route-no">01</b><span> / 03</span></div>
+          <h2 id="route-name">Marine Drive</h2>
+        </div>
+        <div class="row">
+          <button class="step" id="prev" aria-label="Previous route" data-icon="left"></button>
+          <button class="step" id="next" aria-label="Next route" data-icon="right"></button>
+        </div>
+      </div>
+      <div class="facts">
+        <span data-icon="road"></span><span id="length"></span><i></i>
+        <span data-icon="riders"></span>4 riders<i></i>
+        <span id="weather-icon"></span><span id="weather"></span>
+      </div>
+      <button class="primary" id="start"><span data-icon="flag"></span> Start race <span data-icon="go"></span></button>
+    </section>
+    <section id="kit" aria-label="Rider kit">
+      <div class="overline">Rider kit</div>
+      <div class="row"></div>
+    </section>
+  </main>
+  <div id="options" hidden>
+    <button id="sound" class="icon" aria-label="Mute audio" data-icon="sound"></button>
+    <button id="help" class="icon" aria-label="How to play" data-icon="pad"></button>
+    <button id="fullscreen" class="icon" aria-label="Enter fullscreen" data-icon="expand"></button>
+    <button id="pause" class="icon" aria-label="Pause race" data-icon="pause" hidden></button>
+  </div>
+  <section id="hud" aria-label="Race dashboard" hidden>
+    <div id="place"><div><strong id="rank">4</strong><span> / 4</span></div><div id="purse">₹0</div></div>
+    <div id="status">
+      <div><span id="race-name"></span><time id="time"></time></div>
+      <div id="progress"><div></div></div>
+      <div><span id="bags"></span><span id="remaining"></span></div>
+    </div>
+    <div id="waypoint"><span data-icon="package"></span><b></b></div>
+    <canvas id="map" width="360" height="360" aria-label="Course radar"></canvas>
+    <div id="gauge">
+      <div class="speed"><strong id="speed">0</strong> km/h</div>
+      <div class="bar"><span data-icon="bolt"></span><div id="tank"><div></div></div></div>
+      <span id="charge">Boost</span>
+    </div>
+    <div id="countdown" role="status"></div>
+    <output id="notice" hidden></output>
+    <div id="keys"><kbd>W</kbd> Gas <kbd>A</kbd><kbd>D</kbd> Steer <kbd>S</kbd> Brake <kbd>Shift</kbd> Boost <kbd>V</kbd> View</div>
+    <nav aria-label="Touch controls">
+      <button data-key="a" aria-label="Steer left" data-icon="left"></button>
+      <button data-key="d" aria-label="Steer right" data-icon="right"></button>
+      <button data-key="s" aria-label="Brake" data-icon="brake"></button>
+      <button data-key="shift" aria-label="Boost" data-icon="bolt"></button>
+    </nav>
+  </section>
+  <dialog>
+    <div class="overline" id="kicker"></div>
+    <h2></h2>
+    <div id="details"></div>
+    <button class="primary" id="resume"></button>
+    <div class="row">
+      <button class="secondary" id="retry">Restart</button>
+      <button class="secondary" id="home">Race menu</button>
+    </div>
+  </dialog>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

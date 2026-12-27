@@ -1,0 +1,26 @@
+{
+  "browser": "Chrome 159.0.8154.113",
+  "result": "MARINE DRIVE\nVICTORY\nTime\n00:56.07\nPersonal best\n00:56.07\nDelivered\n2 / 5\nRace earnings\n₹740\n1. You\n00:56.07\n2. Zoya\n5 m behind\n3. Arjun\n14 m behind\n4. Kabir\n16 m behind\nRACE AGAIN\nRace menu",
+  "desktop": "1440x900: launch, help, audio toggle, full Marine Drive race, steering, pause/resume, boost, switch view, results, saved best, replay and exit.",
+  "emulatedTouch": "390x844, 844x390, 320x568: route and kit switching, Colaba start, steering and boost taps, retry, exit.",
+  "errors": [],
+  "sha256": {
+    "index.html": "835d085e3b51050f167ecc9739f1f3041e0704729c41dbe3e91261638c19e28d",
+    "style.css": "7f436b12623cce30560c0f9f8599d9abb7e6a8906f0ad5e3aa9a9fb3aebadeaf",
+    "package-lock.json": "90f223579363dffdf20704e02e834d8e1883890ebe1f0799ed0eb6e859fd6d91",
+    "audio.js": "c47c5d38814f397200af7769725b38185cf5570a4c6cc84ab5ff6efcb139769f",
+    "bike.js": "41390f9093cd912ded166525848e293a5ee2e6e44553affcc9c638426b84a13e",
+    "coast.js": "97890445a7be01d0789c0f0e207a8e822e6bbd50ecaa972985bbadd7841f90c7",
+    "geometry.js": "1f8054a16fb607e8d2360b7b965d89021ce55365e875168fb5d03f30522d691b",
+    "main.js": "551f64f43d3367545b154e1ef3e8348033a9846297697a9db8509309383fcbe9",
+    "race.js": "398416d1dc52e4fa389734e93b1ad9bbcafa3e7d4b12e86a7cf6f7b83facaf26",
+    "traffic.js": "ec7dde803d7ecc256fda3325d7d24da3a827fc566ee7afb57700bc77c808a288",
+    "world.js": "de5db80c5b6ce2036bd81d06772ac6d6e47e6e19858106573b540f3e746022a3",
+    "public/art/asphalt_02.jpg": "7137540d6e57c47e3a7d6008c22c8d59299d0aba0f148c4d8e445a83d311cb38",
+    "public/art/asphalt_02_nor_gl.jpg": "a9c8a6b1952ba709af28e1c460969073dc2fc13edb78bc82d72d9cef1725db40",
+    "public/art/asphalt_02_rough.jpg": "f5fa5d13b196ae86cd9d1023175f5b03e1c73b46d18c577d6d8d61931b8903e4",
+    "public/art/concrete_wall_007.jpg": "41c55dedddaf760cc9bb3a45a3acf3fe495a22c98ff3d1bb1fce695ba72047a0",
+    "public/art/environment.jpg": "221cb69ab1f433588b8e9a0024b67501d00a6d80056d893ccf53cedd980b371d",
+    "public/art/sky.webp": "682f84f6b24a45d49e88e317ee3571d3d12c6c15769c42262062622aec80916a"
+  }
+}
