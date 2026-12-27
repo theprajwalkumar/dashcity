@@ -2,6 +2,10 @@
 
 A single-player WebGL motorcycle game. Race three computer-controlled couriers through a fictional Mumbai waterfront, bridge and market. Each course has five pickups and its own best time, saved in the browser.
 
+
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/1f5dc904-7e7b-4821-9cfa-04045f21b00a" />
+
+
 ## Run
 
 Use Node.js 22.12+ and a WebGL 2 browser.
